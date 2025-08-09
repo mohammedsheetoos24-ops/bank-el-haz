@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>بنك الحظ - Prototype</title>
+<link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body dir="rtl" class="egy">
+<header>
+  <h1>بنك الحظ — Prototype</h1>
+  <p class="muted">نسخة تجريبية — افتحها على جهازك: افتح ملف <code>index.html</code></p>
+</header>
+
+<main>
+  <section id="board-area">
+    <div id="board"></div>
+    <div id="controls">
+      <div id="players-info"></div>
+      <div id="log"></div>
+      <div class="buttons">
+        <button id="rollBtn">ارمِ الزهُر</button>
+        <button id="endTurnBtn" disabled>إنهاء الدور</button>
+        <button id="newGameBtn">لعبة جديدة</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <small>بسيط ومفتوح المصدر — تم صنعه كـ prototype. لو عايز أعدّل أو أحط لعب أونلاين حقيقي، أبعتلي.</small>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('service-worker.js').then(()=>console.log('SW registered')).catch(e=>console.log('SW failed',e));
+}
+</script>
+</body>
+
+</html>
